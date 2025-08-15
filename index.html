@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="user hide-details" id="userBox">
+        <img src="2b08ae80c3c6b7d0a5d7b0d9a0e137f7.jpg" onclick="openinfo()">
+        <div class="info">
+            <h1>EFREM MELKAMU</h1>
+            <p>Working as a Product Mananger of<span> Michael Highschool... </span></p>
+            <p>FROM ET,TIGRAY MEKELE </p>
+            <a href="#">Contact With Me</a>
+        </div>
+        <div class="close-icon" onclick="closeinfo()">
+
+        </div>
+    </div>
+
+    <script>
+
+  let userBox = document.getElementById("userBox");
+
+  function openinfo(){
+    userBox.classList.remove("hide-details");
+  }
+  function closeinfo(){
+    userBox.classList.add("hide-details");
+  }
+    </script>
+</body>
+</html>
